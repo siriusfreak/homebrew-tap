@@ -5,7 +5,7 @@ Homebrew formulas for [gleisdreieck](https://github.com/siriusfreak/gleisdreieck
 | Formula | Installs |
 |---|---|
 | `gleisdreieck-launcher` | `gleisdreieck-daemon`, the small launcher that OpenIDEA starts and pins by hash (release `launcher-v1`; practically never updated) |
-| `gleisdreieck-daemon` | `gleisdreieckd`, the engine of gleisdreieck-daemon (one release per `daemon-v<version>`) |
+| `gleisdreieck-daemon` | `gleisdreieckd`, the engine of gleisdreieck-daemon (one release per `daemon-v<version>`), and `gopackagesdriver`, the shim through which gopls finds the Bazel packages driver of a synced workspace (since 0.1.4) |
 
 ```sh
 brew install siriusfreak/tap/gleisdreieck-launcher siriusfreak/tap/gleisdreieck-daemon

@@ -15,22 +15,22 @@ class GleisdreieckDaemon < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/siriusfreak/gleisdreieck/releases/download/daemon-v0.2.0/gleisdreieck-daemon-0.2.0-aarch64-apple-darwin.tar.gz"
-      sha256 "075d67641fc08746fca5fdd716fca2f57a9a21e5f667209a3c03b02e6e309266"
+      url "https://github.com/siriusfreak/gleisdreieck/releases/download/daemon-v0.2.1/gleisdreieck-daemon-0.2.1-aarch64-apple-darwin.tar.gz"
+      sha256 "a96d64b2217a494a68457e72b1c3a0c04f5a76b91b0320ed6c33711b7f98a249"
     end
     on_intel do
-      url "https://github.com/siriusfreak/gleisdreieck/releases/download/daemon-v0.2.0/gleisdreieck-daemon-0.2.0-x86_64-apple-darwin.tar.gz"
-      sha256 "460f98cab1f6454ba1bf80842186c9f2ce4fdf0eca3fd67286e8187c9fe16a43"
+      url "https://github.com/siriusfreak/gleisdreieck/releases/download/daemon-v0.2.1/gleisdreieck-daemon-0.2.1-x86_64-apple-darwin.tar.gz"
+      sha256 "5d6316d7da23e85b27a2a5d82c55a41a6dae1f5bc6735048d621d22bc0f08b5a"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/siriusfreak/gleisdreieck/releases/download/daemon-v0.2.0/gleisdreieck-daemon-0.2.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "57e7c19223e337a2a41f47d6e94159e77e341f678a951485de14c920916c46e9"
+      url "https://github.com/siriusfreak/gleisdreieck/releases/download/daemon-v0.2.1/gleisdreieck-daemon-0.2.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "a83c9b089262d1a1032713418155ea3bd155f8ba283b99b24419f35a6e4d750a"
     end
     on_intel do
-      url "https://github.com/siriusfreak/gleisdreieck/releases/download/daemon-v0.2.0/gleisdreieck-daemon-0.2.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "e96e7237852f308a3e209ef4da3a74e2c09af62f99f94898aae9c023052d3c17"
+      url "https://github.com/siriusfreak/gleisdreieck/releases/download/daemon-v0.2.1/gleisdreieck-daemon-0.2.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "dd8cd564d9064f9e85f284987fb160e29fd32d043e591c23fed74cba8ede551c"
     end
   end
 
@@ -44,7 +44,9 @@ class GleisdreieckDaemon < Formula
   def caveats
     <<~EOS
       Install gleisdreieck-daemon first, then install or update the OpenIDEA plugin. If the plugin was
-      installed first, re-select 'process:gleisdreieck-daemon' in Settings > Plugins.
+      installed first, or OpenIDEA logs "gleisdreieck-daemon was not found on PATH" (it reads PATH from
+      your login shell), choose #{HOMEBREW_PREFIX}/bin/gleisdreieck-daemon for 'process:gleisdreieck-daemon'
+      in Settings > Plugins > Bazel (gleisdreieck) > Choose executable..., then run Bazel: Connect to Daemon.
 
       A running daemon picks up an upgraded engine by itself when it is idle (same pid, clients reconnect).
       Docs: https://github.com/siriusfreak/gleisdreieck/blob/main/docs/daemon-install.md

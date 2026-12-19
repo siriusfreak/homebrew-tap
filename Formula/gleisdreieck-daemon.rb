@@ -15,22 +15,22 @@ class GleisdreieckDaemon < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/siriusfreak/gleisdreieck/releases/download/daemon-v0.2.1/gleisdreieck-daemon-0.2.1-aarch64-apple-darwin.tar.gz"
-      sha256 "a96d64b2217a494a68457e72b1c3a0c04f5a76b91b0320ed6c33711b7f98a249"
+      url "https://github.com/siriusfreak/gleisdreieck/releases/download/daemon-v0.2.2/gleisdreieck-daemon-0.2.2-aarch64-apple-darwin.tar.gz"
+      sha256 "7cb8b9b609f48a4b6dabe589622bb1f51fc1195caf4f1b96c4f4e7080beb44bf"
     end
     on_intel do
-      url "https://github.com/siriusfreak/gleisdreieck/releases/download/daemon-v0.2.1/gleisdreieck-daemon-0.2.1-x86_64-apple-darwin.tar.gz"
-      sha256 "5d6316d7da23e85b27a2a5d82c55a41a6dae1f5bc6735048d621d22bc0f08b5a"
+      url "https://github.com/siriusfreak/gleisdreieck/releases/download/daemon-v0.2.2/gleisdreieck-daemon-0.2.2-x86_64-apple-darwin.tar.gz"
+      sha256 "db4b0252421f520540e52a43bb71da46ce283f161e3d86c0b2bf97aeb35ecbbb"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/siriusfreak/gleisdreieck/releases/download/daemon-v0.2.1/gleisdreieck-daemon-0.2.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "a83c9b089262d1a1032713418155ea3bd155f8ba283b99b24419f35a6e4d750a"
+      url "https://github.com/siriusfreak/gleisdreieck/releases/download/daemon-v0.2.2/gleisdreieck-daemon-0.2.2-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "8ba21cc5a7bdf055e178f572dbfb93bc6cee268e95040c6ae2bb5130656748bc"
     end
     on_intel do
-      url "https://github.com/siriusfreak/gleisdreieck/releases/download/daemon-v0.2.1/gleisdreieck-daemon-0.2.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "dd8cd564d9064f9e85f284987fb160e29fd32d043e591c23fed74cba8ede551c"
+      url "https://github.com/siriusfreak/gleisdreieck/releases/download/daemon-v0.2.2/gleisdreieck-daemon-0.2.2-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "388f825f6565bddd489a7690defa9fbd9b1f473d1bcbf4fe8bc71c37a592b805"
     end
   end
 
